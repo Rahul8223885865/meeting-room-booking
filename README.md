@@ -1,14 +1,14 @@
 MeetingRoom Booking System 
 
-Afull-stack web application to manage meeting and schedule and bookings.
+A full-stack web application to manage meeting and schedule and bookings.
 
 
- TECH STACK
+ TECH-STACK
 
  1) Frontend: React.js , Vite ,Axios.
  2) Backend: Node>js,Express.js
  3) Database: MySql
- 4) ALI Testing :Postman
+ 4) AI Testing :Postman
 
  FEATURE
 
