@@ -70,5 +70,5 @@ FUTURE IMPROVEMENTS
 4)automated backend and frontend tests.
 5) Enhanced user experience and accessibility 
 
- 
+ I Rahul singh confirm that i completed this assignment by myself,withing the time box,without using AI Assistance or AI code generation of any kind and without help for many other people ,any external sources i used are listed above.  date-16-12-2026.
  
