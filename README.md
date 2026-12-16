@@ -28,7 +28,6 @@ A full-stack web application to manage meeting and schedule and bookings.
  NPM.
 
  Installation and setup
- git clone<>
  cd meeting-room-booking
 
  Backend setup 
